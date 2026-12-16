@@ -1,0 +1,5591 @@
+{
+  "study": "ci_coverage",
+  "alpha": 0.05,
+  "nominal_coverage": 0.95,
+  "n_reps": 2000,
+  "n_reps_boot": 2000,
+  "n_boot": 300,
+  "seed": 202603,
+  "binormal_cells": [
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 5,
+      "n_neg": 995,
+      "prevalence": 0.005,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.8051315577889447,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.809,
+          "coverage_ci": [
+            0.7910743795290797,
+            0.8260148537936105
+          ],
+          "lower_miss_rate": 0.1745,
+          "upper_miss_rate": 0.0165,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.347,
+          "overshoot_ci": [
+            0.3261251068532031,
+            0.36832439419404694
+          ],
+          "mean_clipped_width": 0.3281559868757723,
+          "median_clipped_width": 0.32166532714010443
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.868,
+          "coverage_ci": [
+            0.8523749596999942,
+            0.8825371298594424
+          ],
+          "lower_miss_rate": 0.1275,
+          "upper_miss_rate": 0.0045,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.742,
+          "overshoot_ci": [
+            0.7222286698575138,
+            0.761059390224954
+          ],
+          "mean_clipped_width": 0.4221858874909079,
+          "median_clipped_width": 0.41228338598472514
+        },
+        "delong_logit": {
+          "coverage": 0.8525,
+          "coverage_ci": [
+            0.8361933455223196,
+            0.8677655816249799
+          ],
+          "lower_miss_rate": 0.1205,
+          "upper_miss_rate": 0.027,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.33632536525201306,
+          "median_clipped_width": 0.3378366604043343
+        },
+        "hanley_mcneil": {
+          "coverage": 0.946,
+          "coverage_ci": [
+            0.9351721452311595,
+            0.9554953768613262
+          ],
+          "lower_miss_rate": 0.0465,
+          "upper_miss_rate": 0.0075,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.735,
+          "overshoot_ci": [
+            0.715072736280048,
+            0.7542360167701309
+          ],
+          "mean_clipped_width": 0.39699333264090414,
+          "median_clipped_width": 0.4122777743990376
+        },
+        "newcombe_m5": {
+          "coverage": 0.9645,
+          "coverage_ci": [
+            0.9554304746272148,
+            0.9721721749509219
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0355,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.3611991441145807,
+          "median_clipped_width": 0.36713259113107205
+        },
+        "hm_score_asym": {
+          "coverage": 0.9865,
+          "coverage_ci": [
+            0.9804185964352804,
+            0.9910850720055737
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0135,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.3887016164603193,
+          "median_clipped_width": 0.3947798519142719
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 5,
+      "n_neg": 995,
+      "prevalence": 0.005,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9502511557788944,
+      "auc_eq_1_rate": 0.0015,
+      "auc_eq_1_ci": [
+        0.00030944294931233306,
+        0.004377320104529616
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6475,
+          "coverage_ci": [
+            0.626107849822736,
+            0.6684588319230789
+          ],
+          "lower_miss_rate": 0.346,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.7545,
+          "overshoot_ci": [
+            0.7350231420774179,
+            0.7732279359747588
+          ],
+          "mean_clipped_width": 0.10951100685121426,
+          "median_clipped_width": 0.07804008180093847
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.7095,
+          "coverage_ci": [
+            0.6890562878364467,
+            0.7293277582846536
+          ],
+          "lower_miss_rate": 0.2875,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0015,
+          "overshoot_rate": 0.9295,
+          "overshoot_ci": [
+            0.9173887368472241,
+            0.9403328051506415
+          ],
+          "mean_clipped_width": 0.13604171695301512,
+          "median_clipped_width": 0.09710244046033245
+        },
+        "delong_logit": {
+          "coverage": 0.734,
+          "coverage_ci": [
+            0.7140509724029867,
+            0.7532607358598383
+          ],
+          "lower_miss_rate": 0.2325,
+          "upper_miss_rate": 0.0335,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1455058279588402,
+          "median_clipped_width": 0.10607255535024745
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9325,
+          "coverage_ci": [
+            0.9206070121706527,
+            0.9431048690665348
+          ],
+          "lower_miss_rate": 0.067,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.998,
+          "overshoot_ci": [
+            0.9948871913946538,
+            0.999454806874789
+          ],
+          "mean_clipped_width": 0.1679693145699236,
+          "median_clipped_width": 0.15292581132912686
+        },
+        "newcombe_m5": {
+          "coverage": 0.9575,
+          "coverage_ci": [
+            0.9477140867576258,
+            0.9659139254068492
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0425,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.25375141742233526,
+          "median_clipped_width": 0.24542971786971846
+        },
+        "hm_score_asym": {
+          "coverage": 0.9835,
+          "coverage_ci": [
+            0.9769053016761622,
+            0.9886156416197649
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0165,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.29905820187582116,
+          "median_clipped_width": 0.29138947467664805
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 5,
+      "n_neg": 995,
+      "prevalence": 0.005,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9903801005025125,
+      "auc_eq_1_rate": 0.057,
+      "auc_eq_1_ci": [
+        0.04724496680126704,
+        0.06807750437936282
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.5165,
+          "coverage_ci": [
+            0.4943382541398135,
+            0.5386133057688081
+          ],
+          "lower_miss_rate": 0.4835,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.057,
+          "collapse_ci": [
+            0.04724496680126704,
+            0.06807750437936282
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.913,
+          "overshoot_ci": [
+            0.8997844071735885,
+            0.9249894024215847
+          ],
+          "mean_clipped_width": 0.024765784123421248,
+          "median_clipped_width": 0.010455290436712006
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.5495,
+          "coverage_ci": [
+            0.5273854037062273,
+            0.5714692666287773
+          ],
+          "lower_miss_rate": 0.3935,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.057,
+          "collapse_ci": [
+            0.04724496680126704,
+            0.06807750437936282
+          ],
+          "nan_rate": 0.057,
+          "overshoot_rate": 0.936,
+          "overshoot_ci": [
+            0.924369519123114,
+            0.9463310123331928
+          ],
+          "mean_clipped_width": 0.03228459792361417,
+          "median_clipped_width": 0.013843448672467562
+        },
+        "delong_logit": {
+          "coverage": 0.637,
+          "coverage_ci": [
+            0.6154868962913556,
+            0.6581106719520875
+          ],
+          "lower_miss_rate": 0.332,
+          "upper_miss_rate": 0.031,
+          "collapse_rate": 0.057,
+          "collapse_ci": [
+            0.04724496680126704,
+            0.06807750437936282
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.042899827752930726,
+          "median_clipped_width": 0.01793696607140355
+        },
+        "hanley_mcneil": {
+          "coverage": 0.913,
+          "coverage_ci": [
+            0.8997844071735885,
+            0.9249894024215847
+          ],
+          "lower_miss_rate": 0.087,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.057,
+          "collapse_ci": [
+            0.04724496680126704,
+            0.06807750437936282
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.943,
+          "overshoot_ci": [
+            0.9319224956206372,
+            0.952755033198733
+          ],
+          "mean_clipped_width": 0.0575814295737529,
+          "median_clipped_width": 0.04438254752393589
+        },
+        "newcombe_m5": {
+          "coverage": 0.974,
+          "coverage_ci": [
+            0.9660429652783932,
+            0.980522382754803
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.026,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20503843167712033,
+          "median_clipped_width": 0.1975296570476176
+        },
+        "hm_score_asym": {
+          "coverage": 0.9875,
+          "coverage_ci": [
+            0.981602506586062,
+            0.9918947691611225
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0125,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2599093570098311,
+          "median_clipped_width": 0.2539891063583468
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 5,
+      "n_neg": 995,
+      "prevalence": 0.005,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9990500502512563,
+      "auc_eq_1_rate": 0.508,
+      "auc_eq_1_ci": [
+        0.4858416127869724,
+        0.5301349012521985
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.3715,
+          "coverage_ci": [
+            0.35027437032825404,
+            0.3931030650883703
+          ],
+          "lower_miss_rate": 0.6285,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.508,
+          "collapse_ci": [
+            0.4858416127869724,
+            0.5301349012521985
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.492,
+          "overshoot_ci": [
+            0.4698650987478014,
+            0.5141583872130275
+          ],
+          "mean_clipped_width": 0.0027711761955098897,
+          "median_clipped_width": 0.0
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.3715,
+          "coverage_ci": [
+            0.35027437032825404,
+            0.3931030650883703
+          ],
+          "lower_miss_rate": 0.1205,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.508,
+          "collapse_ci": [
+            0.4858416127869724,
+            0.5301349012521985
+          ],
+          "nan_rate": 0.508,
+          "overshoot_rate": 0.492,
+          "overshoot_ci": [
+            0.4698650987478014,
+            0.5141583872130275
+          ],
+          "mean_clipped_width": 0.006808585564738137,
+          "median_clipped_width": 0.0022443681728628873
+        },
+        "delong_logit": {
+          "coverage": 0.4605,
+          "coverage_ci": [
+            0.4384769386042098,
+            0.482639028458486
+          ],
+          "lower_miss_rate": 0.508,
+          "upper_miss_rate": 0.0315,
+          "collapse_rate": 0.508,
+          "collapse_ci": [
+            0.4858416127869724,
+            0.5301349012521985
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.006294605398926036,
+          "median_clipped_width": 0.0
+        },
+        "hanley_mcneil": {
+          "coverage": 0.492,
+          "coverage_ci": [
+            0.4698650987478014,
+            0.5141583872130275
+          ],
+          "lower_miss_rate": 0.508,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.508,
+          "collapse_ci": [
+            0.4858416127869724,
+            0.5301349012521985
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.492,
+          "overshoot_ci": [
+            0.4698650987478014,
+            0.5141583872130275
+          ],
+          "mean_clipped_width": 0.011442882313560596,
+          "median_clipped_width": 0.0
+        },
+        "newcombe_m5": {
+          "coverage": 0.9895,
+          "coverage_ci": [
+            0.983994205121303,
+            0.9934889143418358
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0105,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.19172288162462126,
+          "median_clipped_width": 0.19011117896702656
+        },
+        "hm_score_asym": {
+          "coverage": 0.9935,
+          "coverage_ci": [
+            0.9889104507283436,
+            0.9965346187913324
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2497154559678977,
+          "median_clipped_width": 0.24851362057832616
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.7999213636363636,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8825,
+          "coverage_ci": [
+            0.8675737631091831,
+            0.8962942213103063
+          ],
+          "lower_miss_rate": 0.1065,
+          "upper_miss_rate": 0.011,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.032,
+          "overshoot_ci": [
+            0.02472928537813548,
+            0.040681319158607475
+          ],
+          "mean_clipped_width": 0.25693200529187527,
+          "median_clipped_width": 0.25779733303590735
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.9105,
+          "coverage_ci": [
+            0.8971295770394161,
+            0.9226520502911133
+          ],
+          "lower_miss_rate": 0.083,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.101,
+          "overshoot_ci": [
+            0.08813611204483587,
+            0.11504655601289734
+          ],
+          "mean_clipped_width": 0.29411813209863835,
+          "median_clipped_width": 0.29511797122717076
+        },
+        "delong_logit": {
+          "coverage": 0.913,
+          "coverage_ci": [
+            0.8997844071735885,
+            0.9249894024215847
+          ],
+          "lower_miss_rate": 0.066,
+          "upper_miss_rate": 0.021,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2575120081694209,
+          "median_clipped_width": 0.2592194748332263
+        },
+        "hanley_mcneil": {
+          "coverage": 0.967,
+          "coverage_ci": [
+            0.95820545417898,
+            0.9743877761767354
+          ],
+          "lower_miss_rate": 0.028,
+          "upper_miss_rate": 0.005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.252,
+          "overshoot_ci": [
+            0.23309709662224995,
+            0.27163258959860814
+          ],
+          "mean_clipped_width": 0.317544301387807,
+          "median_clipped_width": 0.3291337099678444
+        },
+        "newcombe_m5": {
+          "coverage": 0.9605,
+          "coverage_ci": [
+            0.9510122229893169,
+            0.9686050772106086
+          ],
+          "lower_miss_rate": 0.0075,
+          "upper_miss_rate": 0.032,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2670510963859101,
+          "median_clipped_width": 0.27033727112926553
+        },
+        "hm_score_asym": {
+          "coverage": 0.986,
+          "coverage_ci": [
+            0.9798292487682052,
+            0.9906774799112164
+          ],
+          "lower_miss_rate": 0.002,
+          "upper_miss_rate": 0.012,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.29907663540332025,
+          "median_clipped_width": 0.3031137300267614
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9501316161616162,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.7625,
+          "coverage_ci": [
+            0.7432227804304611,
+            0.7810046066525991
+          ],
+          "lower_miss_rate": 0.2345,
+          "upper_miss_rate": 0.003,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.483,
+          "overshoot_ci": [
+            0.460888161763536,
+            0.5051617462340421
+          ],
+          "mean_clipped_width": 0.09586963601754853,
+          "median_clipped_width": 0.08112472819514022
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.784,
+          "coverage_ci": [
+            0.7653052190548778,
+            0.8018583970784083
+          ],
+          "lower_miss_rate": 0.215,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.6695,
+          "overshoot_ci": [
+            0.6483974194198876,
+            0.69010451207532
+          ],
+          "mean_clipped_width": 0.10558670950901587,
+          "median_clipped_width": 0.08980477130151288
+        },
+        "delong_logit": {
+          "coverage": 0.8275,
+          "coverage_ci": [
+            0.8102151933611881,
+            0.8438187875475089
+          ],
+          "lower_miss_rate": 0.1415,
+          "upper_miss_rate": 0.031,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11550888735986828,
+          "median_clipped_width": 0.09861635174741379
+        },
+        "hanley_mcneil": {
+          "coverage": 0.974,
+          "coverage_ci": [
+            0.9660429652783932,
+            0.980522382754803
+          ],
+          "lower_miss_rate": 0.0255,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.992,
+          "overshoot_ci": [
+            0.9870409314115283,
+            0.9954205953386015
+          ],
+          "mean_clipped_width": 0.13877350843067504,
+          "median_clipped_width": 0.13125886886202764
+        },
+        "newcombe_m5": {
+          "coverage": 0.9675,
+          "coverage_ci": [
+            0.9587618263959311,
+            0.9748294916739725
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0325,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1646142059267433,
+          "median_clipped_width": 0.16117251307595282
+        },
+        "hm_score_asym": {
+          "coverage": 0.9895,
+          "coverage_ci": [
+            0.983994205121303,
+            0.9934889143418358
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0105,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20811488958442,
+          "median_clipped_width": 0.2047311946438296
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9899209090909091,
+      "auc_eq_1_rate": 0.0065,
+      "auc_eq_1_ci": [
+        0.003465381208667553,
+        0.011089549271656375
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6245,
+          "coverage_ci": [
+            0.6028570299482896,
+            0.6457772956128967
+          ],
+          "lower_miss_rate": 0.3745,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0065,
+          "collapse_ci": [
+            0.003465381208667553,
+            0.011089549271656375
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.8965,
+          "overshoot_ci": [
+            0.8823137196913667,
+            0.9095113256560111
+          ],
+          "mean_clipped_width": 0.023805877178107237,
+          "median_clipped_width": 0.014185473956630612
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.6465,
+          "coverage_ci": [
+            0.6250958574731245,
+            0.6674737662823103
+          ],
+          "lower_miss_rate": 0.347,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0065,
+          "collapse_ci": [
+            0.003465381208667553,
+            0.011089549271656375
+          ],
+          "nan_rate": 0.0065,
+          "overshoot_rate": 0.955,
+          "overshoot_ci": [
+            0.9449747471525491,
+            0.9636620426887381
+          ],
+          "mean_clipped_width": 0.02596104415123992,
+          "median_clipped_width": 0.015396286478480015
+        },
+        "delong_logit": {
+          "coverage": 0.7415,
+          "coverage_ci": [
+            0.7217173216768398,
+            0.7605722168605952
+          ],
+          "lower_miss_rate": 0.226,
+          "upper_miss_rate": 0.0325,
+          "collapse_rate": 0.0065,
+          "collapse_ci": [
+            0.003465381208667553,
+            0.011089549271656375
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.03693998998119332,
+          "median_clipped_width": 0.02074559388455033
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9665,
+          "coverage_ci": [
+            0.9576495537669191,
+            0.9739455789324679
+          ],
+          "lower_miss_rate": 0.0335,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0065,
+          "collapse_ci": [
+            0.003465381208667553,
+            0.011089549271656375
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9935,
+          "overshoot_ci": [
+            0.9889104507283436,
+            0.9965346187913324
+          ],
+          "mean_clipped_width": 0.04815384855261345,
+          "median_clipped_width": 0.04117739579236235
+        },
+        "newcombe_m5": {
+          "coverage": 0.9685,
+          "coverage_ci": [
+            0.9598760283403746,
+            0.9757114337961033
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0315,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.115485214049913,
+          "median_clipped_width": 0.11054595152904678
+        },
+        "hm_score_asym": {
+          "coverage": 0.987,
+          "coverage_ci": [
+            0.9810096506617758,
+            0.9914908696084256
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.013,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16450841279359066,
+          "median_clipped_width": 0.16009217116540753
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9989679292929293,
+      "auc_eq_1_rate": 0.2935,
+      "auc_eq_1_ci": [
+        0.2736077494175851,
+        0.3139993545533635
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.463,
+          "coverage_ci": [
+            0.4409648725953787,
+            0.4851437541630536
+          ],
+          "lower_miss_rate": 0.537,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.2935,
+          "collapse_ci": [
+            0.2736077494175851,
+            0.3139993545533635
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.706,
+          "overshoot_ci": [
+            0.6854914732779352,
+            0.7259028975854045
+          ],
+          "mean_clipped_width": 0.002871516726795565,
+          "median_clipped_width": 0.0009695173717466088
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.492,
+          "coverage_ci": [
+            0.4698650987478014,
+            0.5141583872130275
+          ],
+          "lower_miss_rate": 0.2145,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.2935,
+          "collapse_ci": [
+            0.2736077494175851,
+            0.3139993545533635
+          ],
+          "nan_rate": 0.2935,
+          "overshoot_rate": 0.7065,
+          "overshoot_ci": [
+            0.6860006454466365,
+            0.726392250582415
+          ],
+          "mean_clipped_width": 0.004380247809073217,
+          "median_clipped_width": 0.0017015763010218565
+        },
+        "delong_logit": {
+          "coverage": 0.669,
+          "coverage_ci": [
+            0.6478902827939594,
+            0.6896131208932899
+          ],
+          "lower_miss_rate": 0.2935,
+          "upper_miss_rate": 0.0375,
+          "collapse_rate": 0.2935,
+          "collapse_ci": [
+            0.2736077494175851,
+            0.3139993545533635
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.00605818053606957,
+          "median_clipped_width": 0.002610272168755423
+        },
+        "hanley_mcneil": {
+          "coverage": 0.7065,
+          "coverage_ci": [
+            0.6860006454466365,
+            0.726392250582415
+          ],
+          "lower_miss_rate": 0.2935,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.2935,
+          "collapse_ci": [
+            0.2736077494175851,
+            0.3139993545533635
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.7065,
+          "overshoot_ci": [
+            0.6860006454466365,
+            0.726392250582415
+          ],
+          "mean_clipped_width": 0.01054533001707902,
+          "median_clipped_width": 0.007934319181934657
+        },
+        "newcombe_m5": {
+          "coverage": 0.9875,
+          "coverage_ci": [
+            0.981602506586062,
+            0.9918947691611225
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0125,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.10067021229722331,
+          "median_clipped_width": 0.09934983733851355
+        },
+        "hm_score_asym": {
+          "coverage": 0.995,
+          "coverage_ci": [
+            0.9908241049299802,
+            0.9975997802443343
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.15202453754775574,
+          "median_clipped_width": 0.15094069850932323
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.8006934736842105,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.9295,
+          "coverage_ci": [
+            0.9173887368472241,
+            0.9403328051506415
+          ],
+          "lower_miss_rate": 0.0535,
+          "upper_miss_rate": 0.017,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12219476913261812,
+          "median_clipped_width": 0.12236950303900018
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.936,
+          "coverage_ci": [
+            0.924369519123114,
+            0.9463310123331928
+          ],
+          "lower_miss_rate": 0.048,
+          "upper_miss_rate": 0.016,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12496049997942055,
+          "median_clipped_width": 0.12511615175931667
+        },
+        "delong_logit": {
+          "coverage": 0.9385,
+          "coverage_ci": [
+            0.9270625386829529,
+            0.9486298276248826
+          ],
+          "lower_miss_rate": 0.0355,
+          "upper_miss_rate": 0.026,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1223101368464651,
+          "median_clipped_width": 0.1225709807697054
+        },
+        "hanley_mcneil": {
+          "coverage": 0.976,
+          "coverage_ci": [
+            0.9683043044095688,
+            0.9822525154034418
+          ],
+          "lower_miss_rate": 0.0155,
+          "upper_miss_rate": 0.0085,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.14831740687959416,
+          "median_clipped_width": 0.14877699621040252
+        },
+        "newcombe_m5": {
+          "coverage": 0.951,
+          "coverage_ci": [
+            0.9406073548753107,
+            0.9600432430750411
+          ],
+          "lower_miss_rate": 0.02,
+          "upper_miss_rate": 0.029,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12490972207414588,
+          "median_clipped_width": 0.1250690170259227
+        },
+        "hm_score_asym": {
+          "coverage": 0.98,
+          "coverage_ci": [
+            0.9728644227313417,
+            0.9856742130859331
+          ],
+          "lower_miss_rate": 0.0045,
+          "upper_miss_rate": 0.0155,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1458058913836261,
+          "median_clipped_width": 0.14620425469373105
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.949998652631579,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8865,
+          "coverage_ci": [
+            0.8717781830417212,
+            0.900077573371422
+          ],
+          "lower_miss_rate": 0.1045,
+          "upper_miss_rate": 0.009,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0005,
+          "overshoot_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "mean_clipped_width": 0.05368306698853816,
+          "median_clipped_width": 0.05306761410619121
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.893,
+          "coverage_ci": [
+            0.8786221353028858,
+            0.9062136836698657
+          ],
+          "lower_miss_rate": 0.098,
+          "upper_miss_rate": 0.009,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0015,
+          "overshoot_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "mean_clipped_width": 0.05487996400808045,
+          "median_clipped_width": 0.054228587202588496
+        },
+        "delong_logit": {
+          "coverage": 0.9145,
+          "coverage_ci": [
+            0.9013787558092895,
+            0.9263903521633325
+          ],
+          "lower_miss_rate": 0.059,
+          "upper_miss_rate": 0.0265,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05583077294869611,
+          "median_clipped_width": 0.055154937371005464
+        },
+        "hanley_mcneil": {
+          "coverage": 0.991,
+          "coverage_ci": [
+            0.9858132855284855,
+            0.9946575569766045
+          ],
+          "lower_miss_rate": 0.008,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.1855,
+          "overshoot_ci": [
+            0.16868530720768804,
+            0.2032418647301495
+          ],
+          "mean_clipped_width": 0.08301072417058063,
+          "median_clipped_width": 0.08345865124763341
+        },
+        "newcombe_m5": {
+          "coverage": 0.9745,
+          "coverage_ci": [
+            0.9666072555560716,
+            0.980955989389248
+          ],
+          "lower_miss_rate": 0.0015,
+          "upper_miss_rate": 0.024,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0667282911418937,
+          "median_clipped_width": 0.06647745992550058
+        },
+        "hm_score_asym": {
+          "coverage": 0.9915,
+          "coverage_ci": [
+            0.9864254538002681,
+            0.9950408649782188
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0085,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0874333241884013,
+          "median_clipped_width": 0.08724630553343549
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9899506105263158,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8175,
+          "coverage_ci": [
+            0.7998607242707143,
+            0.8342031482754472
+          ],
+          "lower_miss_rate": 0.181,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.1805,
+          "overshoot_ci": [
+            0.16387216307325234,
+            0.1980699376816261
+          ],
+          "mean_clipped_width": 0.01688898225377931,
+          "median_clipped_width": 0.014806044681978103
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.8205,
+          "coverage_ci": [
+            0.8029650186002335,
+            0.837089893082561
+          ],
+          "lower_miss_rate": 0.178,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.209,
+          "overshoot_ci": [
+            0.19136731735047627,
+            0.22748986582015396
+          ],
+          "mean_clipped_width": 0.017197099639053182,
+          "median_clipped_width": 0.015096973586955165
+        },
+        "delong_logit": {
+          "coverage": 0.871,
+          "coverage_ci": [
+            0.8555143972675318,
+            0.8853885927325867
+          ],
+          "lower_miss_rate": 0.102,
+          "upper_miss_rate": 0.027,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.019574373428851922,
+          "median_clipped_width": 0.016495734353384528
+        },
+        "hanley_mcneil": {
+          "coverage": 0.995,
+          "coverage_ci": [
+            0.9908241049299802,
+            0.9975997802443343
+          ],
+          "lower_miss_rate": 0.005,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.999,
+          "overshoot_ci": [
+            0.9963923714301715,
+            0.9998788724094432
+          ],
+          "mean_clipped_width": 0.02893575156210997,
+          "median_clipped_width": 0.02763468010344866
+        },
+        "newcombe_m5": {
+          "coverage": 0.9835,
+          "coverage_ci": [
+            0.9769053016761622,
+            0.9886156416197649
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0165,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.03481941196159578,
+          "median_clipped_width": 0.03413548718434117
+        },
+        "hm_score_asym": {
+          "coverage": 0.995,
+          "coverage_ci": [
+            0.9908241049299802,
+            0.9975997802443343
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.051568236238571645,
+          "median_clipped_width": 0.05073250750847347
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9990443684210527,
+      "auc_eq_1_rate": 0.015,
+      "auc_eq_1_ci": [
+        0.010142718291276455,
+        0.02134466751107879
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6655,
+          "coverage_ci": [
+            0.6443410593408142,
+            0.6861726488694542
+          ],
+          "lower_miss_rate": 0.3345,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.015,
+          "collapse_ci": [
+            0.010142718291276455,
+            0.02134466751107879
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.947,
+          "overshoot_ci": [
+            0.9362572070012273,
+            0.9564069564074236
+          ],
+          "mean_clipped_width": 0.0022559994684925064,
+          "median_clipped_width": 0.0015196866877433268
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.6665,
+          "coverage_ci": [
+            0.6453549926000999,
+            0.6871557716059697
+          ],
+          "lower_miss_rate": 0.3185,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.015,
+          "collapse_ci": [
+            0.010142718291276455,
+            0.02134466751107879
+          ],
+          "nan_rate": 0.015,
+          "overshoot_rate": 0.9525,
+          "overshoot_ci": [
+            0.9422429973496298,
+            0.961402453675573
+          ],
+          "mean_clipped_width": 0.002315462963248991,
+          "median_clipped_width": 0.0015467453597773906
+        },
+        "delong_logit": {
+          "coverage": 0.8515,
+          "coverage_ci": [
+            0.8351514765208898,
+            0.8668104633442673
+          ],
+          "lower_miss_rate": 0.1245,
+          "upper_miss_rate": 0.024,
+          "collapse_rate": 0.015,
+          "collapse_ci": [
+            0.010142718291276455,
+            0.02134466751107879
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0036357210371231745,
+          "median_clipped_width": 0.0022496321516835005
+        },
+        "hanley_mcneil": {
+          "coverage": 0.976,
+          "coverage_ci": [
+            0.9683043044095688,
+            0.9822525154034418
+          ],
+          "lower_miss_rate": 0.024,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.015,
+          "collapse_ci": [
+            0.010142718291276455,
+            0.02134466751107879
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.985,
+          "overshoot_ci": [
+            0.9786553324889212,
+            0.9898572817087236
+          ],
+          "mean_clipped_width": 0.006362455542532053,
+          "median_clipped_width": 0.005660036133182
+        },
+        "newcombe_m5": {
+          "coverage": 0.9935,
+          "coverage_ci": [
+            0.9889104507283436,
+            0.9965346187913324
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.022209524756286476,
+          "median_clipped_width": 0.021707090380047478
+        },
+        "hm_score_asym": {
+          "coverage": 0.9975,
+          "coverage_ci": [
+            0.9941755546654815,
+            0.9991877740248061
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0025,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.03822697612487129,
+          "median_clipped_width": 0.03771617499926627
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 10,
+      "n_neg": 190,
+      "prevalence": 0.05,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.8004905263157895,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8775,
+          "coverage_ci": [
+            0.8623255578273737,
+            0.8915576720961725
+          ],
+          "lower_miss_rate": 0.111,
+          "upper_miss_rate": 0.0115,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.039,
+          "overshoot_ci": [
+            0.030947659678076025,
+            0.048436846763937946
+          ],
+          "mean_clipped_width": 0.2646186695795483,
+          "median_clipped_width": 0.2638390951681022
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.9035,
+          "coverage_ci": [
+            0.8897112735162618,
+            0.9160921332603494
+          ],
+          "lower_miss_rate": 0.09,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.1185,
+          "overshoot_ci": [
+            0.10465244638268575,
+            0.13347651670707597
+          ],
+          "mean_clipped_width": 0.2981594471327846,
+          "median_clipped_width": 0.29683459158625136
+        },
+        "delong_logit": {
+          "coverage": 0.9105,
+          "coverage_ci": [
+            0.8971295770394161,
+            0.9226520502911133
+          ],
+          "lower_miss_rate": 0.0615,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2652650422177373,
+          "median_clipped_width": 0.26659957252037236
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9675,
+          "coverage_ci": [
+            0.9587618263959311,
+            0.9748294916739725
+          ],
+          "lower_miss_rate": 0.0265,
+          "upper_miss_rate": 0.006,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.2635,
+          "overshoot_ci": [
+            0.2443013008442671,
+            0.2833943793502171
+          ],
+          "mean_clipped_width": 0.31948823247566577,
+          "median_clipped_width": 0.3320188807348785
+        },
+        "newcombe_m5": {
+          "coverage": 0.9605,
+          "coverage_ci": [
+            0.9510122229893169,
+            0.9686050772106086
+          ],
+          "lower_miss_rate": 0.0075,
+          "upper_miss_rate": 0.032,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.27258718040102864,
+          "median_clipped_width": 0.2761518508913252
+        },
+        "hm_score_asym": {
+          "coverage": 0.9835,
+          "coverage_ci": [
+            0.9769053016761622,
+            0.9886156416197649
+          ],
+          "lower_miss_rate": 0.001,
+          "upper_miss_rate": 0.0155,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.30225643456720047,
+          "median_clipped_width": 0.3064939931808959
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 10,
+      "n_neg": 190,
+      "prevalence": 0.05,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9506978947368421,
+      "auc_eq_1_rate": 0.0005,
+      "auc_eq_1_ci": [
+        1.265882386855789e-05,
+        0.0027826398346589465
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.7705,
+          "coverage_ci": [
+            0.7514314957175612,
+            0.7887721809612419
+          ],
+          "lower_miss_rate": 0.227,
+          "upper_miss_rate": 0.0025,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.639,
+          "overshoot_ci": [
+            0.6175090926187883,
+            0.6600825932472003
+          ],
+          "mean_clipped_width": 0.09912582087064885,
+          "median_clipped_width": 0.08637869129543468
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.7905,
+          "coverage_ci": [
+            0.7719952367196227,
+            0.8081490664395747
+          ],
+          "lower_miss_rate": 0.2085,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0005,
+          "overshoot_rate": 0.7855,
+          "overshoot_ci": [
+            0.7668484734065462,
+            0.8033106873882284
+          ],
+          "mean_clipped_width": 0.10713325681789258,
+          "median_clipped_width": 0.0927384468575494
+        },
+        "delong_logit": {
+          "coverage": 0.8585,
+          "coverage_ci": [
+            0.8424497713861031,
+            0.8734910576605707
+          ],
+          "lower_miss_rate": 0.1225,
+          "upper_miss_rate": 0.019,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12196586747754011,
+          "median_clipped_width": 0.10616401868690012
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9675,
+          "coverage_ci": [
+            0.9587618263959311,
+            0.9748294916739725
+          ],
+          "lower_miss_rate": 0.032,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9925,
+          "overshoot_ci": [
+            0.9876600162642141,
+            0.9957964082431108
+          ],
+          "mean_clipped_width": 0.1375901473620138,
+          "median_clipped_width": 0.13267767774833894
+        },
+        "newcombe_m5": {
+          "coverage": 0.975,
+          "coverage_ci": [
+            0.967172228850995,
+            0.9813888943236628
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.025,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1688435530970351,
+          "median_clipped_width": 0.16675216584412755
+        },
+        "hm_score_asym": {
+          "coverage": 0.9885,
+          "coverage_ci": [
+            0.9827940518936594,
+            0.9926964059578242
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0115,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20976472019636067,
+          "median_clipped_width": 0.20758200135801597
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 10,
+      "n_neg": 190,
+      "prevalence": 0.05,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9894997368421052,
+      "auc_eq_1_rate": 0.0625,
+      "auc_eq_1_ci": [
+        0.0522891206534508,
+        0.07401524078426008
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6705,
+          "coverage_ci": [
+            0.6494117714982688,
+            0.691087215523428
+          ],
+          "lower_miss_rate": 0.3295,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0625,
+          "collapse_ci": [
+            0.0522891206534508,
+            0.07401524078426008
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.927,
+          "overshoot_ci": [
+            0.9147113085259793,
+            0.9380182412811677
+          ],
+          "mean_clipped_width": 0.026127281860322617,
+          "median_clipped_width": 0.016779426709968293
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.6815,
+          "coverage_ci": [
+            0.6605766493800689,
+            0.7018899402362304
+          ],
+          "lower_miss_rate": 0.256,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0625,
+          "collapse_ci": [
+            0.0522891206534508,
+            0.07401524078426008
+          ],
+          "nan_rate": 0.0625,
+          "overshoot_rate": 0.932,
+          "overshoot_ci": [
+            0.9200702132454988,
+            0.9426432822445381
+          ],
+          "mean_clipped_width": 0.029733865055650656,
+          "median_clipped_width": 0.019071197738892542
+        },
+        "delong_logit": {
+          "coverage": 0.861,
+          "coverage_ci": [
+            0.8450593255704875,
+            0.8758739509579629
+          ],
+          "lower_miss_rate": 0.106,
+          "upper_miss_rate": 0.033,
+          "collapse_rate": 0.0625,
+          "collapse_ci": [
+            0.0522891206534508,
+            0.07401524078426008
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.04417108332260507,
+          "median_clipped_width": 0.02858295869741767
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9375,
+          "coverage_ci": [
+            0.92598475921574,
+            0.9477108793465492
+          ],
+          "lower_miss_rate": 0.0625,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0625,
+          "collapse_ci": [
+            0.0522891206534508,
+            0.07401524078426008
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9375,
+          "overshoot_ci": [
+            0.92598475921574,
+            0.9477108793465492
+          ],
+          "mean_clipped_width": 0.0486823366183427,
+          "median_clipped_width": 0.041082053869532675
+        },
+        "newcombe_m5": {
+          "coverage": 0.972,
+          "coverage_ci": [
+            0.9637922708941107,
+            0.9787813191809112
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12083475349347846,
+          "median_clipped_width": 0.11515235995062734
+        },
+        "hm_score_asym": {
+          "coverage": 0.987,
+          "coverage_ci": [
+            0.9810096506617758,
+            0.9914908696084256
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.013,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16703861174162848,
+          "median_clipped_width": 0.1619672854118347
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 10,
+      "n_neg": 190,
+      "prevalence": 0.05,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.999003947368421,
+      "auc_eq_1_rate": 0.5845,
+      "auc_eq_1_ci": [
+        0.5625412924978928,
+        0.6062105842423628
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.4155,
+          "coverage_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "lower_miss_rate": 0.5845,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.5845,
+          "collapse_ci": [
+            0.5625412924978928,
+            0.6062105842423628
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.4155,
+          "overshoot_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "mean_clipped_width": 0.0029971675548742228,
+          "median_clipped_width": 0.0
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.4155,
+          "coverage_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.5845,
+          "collapse_ci": [
+            0.5625412924978928,
+            0.6062105842423628
+          ],
+          "nan_rate": 0.5845,
+          "overshoot_rate": 0.4155,
+          "overshoot_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "mean_clipped_width": 0.0076339752493131225,
+          "median_clipped_width": 0.003739980043765412
+        },
+        "delong_logit": {
+          "coverage": 0.379,
+          "coverage_ci": [
+            0.35767876224375444,
+            0.4006766223346049
+          ],
+          "lower_miss_rate": 0.5845,
+          "upper_miss_rate": 0.0365,
+          "collapse_rate": 0.5845,
+          "collapse_ci": [
+            0.5625412924978928,
+            0.6062105842423628
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0075033406817862055,
+          "median_clipped_width": 0.0
+        },
+        "hanley_mcneil": {
+          "coverage": 0.4155,
+          "coverage_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "lower_miss_rate": 0.5845,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.5845,
+          "collapse_ci": [
+            0.5625412924978928,
+            0.6062105842423628
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.4155,
+          "overshoot_ci": [
+            0.3937894157576371,
+            0.43745870750210725
+          ],
+          "mean_clipped_width": 0.008810905862037085,
+          "median_clipped_width": 0.0
+        },
+        "newcombe_m5": {
+          "coverage": 0.991,
+          "coverage_ci": [
+            0.9858132855284855,
+            0.9946575569766045
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.009,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.10531015957536351,
+          "median_clipped_width": 0.10346890532396869
+        },
+        "hm_score_asym": {
+          "coverage": 0.9945,
+          "coverage_ci": [
+            0.9901803370101006,
+            0.9972513181853675
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0055,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1538649278480931,
+          "median_clipped_width": 0.15235210145771427
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 2000,
+      "n_pos": 10,
+      "n_neg": 1990,
+      "prevalence": 0.005,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.8001043216080402,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.88,
+          "coverage_ci": [
+            0.8649486677851135,
+            0.8939269446288814
+          ],
+          "lower_miss_rate": 0.1045,
+          "upper_miss_rate": 0.0155,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.027,
+          "overshoot_ci": [
+            0.02034685784883317,
+            0.035083640581425705
+          ],
+          "mean_clipped_width": 0.2579588789316559,
+          "median_clipped_width": 0.26037196793643325
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.912,
+          "coverage_ci": [
+            0.8987221171295272,
+            0.9240548222412835
+          ],
+          "lower_miss_rate": 0.082,
+          "upper_miss_rate": 0.006,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0995,
+          "overshoot_ci": [
+            0.0867257711855591,
+            0.11346153253910074
+          ],
+          "mean_clipped_width": 0.2959589978749517,
+          "median_clipped_width": 0.29884135470415407
+        },
+        "delong_logit": {
+          "coverage": 0.912,
+          "coverage_ci": [
+            0.8987221171295272,
+            0.9240548222412835
+          ],
+          "lower_miss_rate": 0.06,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2583903962608788,
+          "median_clipped_width": 0.26285529357200665
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9655,
+          "coverage_ci": [
+            0.9565391285477096,
+            0.9730597804323563
+          ],
+          "lower_miss_rate": 0.0225,
+          "upper_miss_rate": 0.012,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.241,
+          "overshoot_ci": [
+            0.2223965859865035,
+            0.26036565983977983
+          ],
+          "mean_clipped_width": 0.31749071665675205,
+          "median_clipped_width": 0.3282383815411931
+        },
+        "newcombe_m5": {
+          "coverage": 0.9555,
+          "coverage_ci": [
+            0.9455219886425167,
+            0.964113055495469
+          ],
+          "lower_miss_rate": 0.009,
+          "upper_miss_rate": 0.0355,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.26638866839211894,
+          "median_clipped_width": 0.26914508048257346
+        },
+        "hm_score_asym": {
+          "coverage": 0.9815,
+          "coverage_ci": [
+            0.9745896210034589,
+            0.9869416845816678
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0185,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2987265706668047,
+          "median_clipped_width": 0.30230174198712245
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 2000,
+      "n_pos": 10,
+      "n_neg": 1990,
+      "prevalence": 0.005,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9498200753768844,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.7585,
+          "coverage_ci": [
+            0.7391218461127697,
+            0.7771173887786692
+          ],
+          "lower_miss_rate": 0.239,
+          "upper_miss_rate": 0.0025,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.477,
+          "overshoot_ci": [
+            0.45490748298376804,
+            0.499160040079268
+          ],
+          "mean_clipped_width": 0.09725080383107308,
+          "median_clipped_width": 0.08418156076077615
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.783,
+          "coverage_ci": [
+            0.7642765789362526,
+            0.8008900069369307
+          ],
+          "lower_miss_rate": 0.216,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.682,
+          "overshoot_ci": [
+            0.6610844520422329,
+            0.7023806645929835
+          ],
+          "mean_clipped_width": 0.10724275920977604,
+          "median_clipped_width": 0.09351695089430306
+        },
+        "delong_logit": {
+          "coverage": 0.8245,
+          "coverage_ci": [
+            0.8071067881247701,
+            0.8409361670286266
+          ],
+          "lower_miss_rate": 0.152,
+          "upper_miss_rate": 0.0235,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11731272462310618,
+          "median_clipped_width": 0.10046677855746
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9775,
+          "coverage_ci": [
+            0.9700080674226914,
+            0.9835421317874048
+          ],
+          "lower_miss_rate": 0.0225,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.992,
+          "overshoot_ci": [
+            0.9870409314115283,
+            0.9954205953386015
+          ],
+          "mean_clipped_width": 0.13925741476555623,
+          "median_clipped_width": 0.13250910772122393
+        },
+        "newcombe_m5": {
+          "coverage": 0.961,
+          "coverage_ci": [
+            0.951563153236062,
+            0.969052340321924
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.039,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16429428327026152,
+          "median_clipped_width": 0.16131779136239216
+        },
+        "hm_score_asym": {
+          "coverage": 0.989,
+          "coverage_ci": [
+            0.983392983598715,
+            0.9930938772116712
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.011,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20809889263927583,
+          "median_clipped_width": 0.20513753884280667
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 2000,
+      "n_pos": 10,
+      "n_neg": 1990,
+      "prevalence": 0.005,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9903888693467336,
+      "auc_eq_1_rate": 0.0015,
+      "auc_eq_1_ci": [
+        0.00030944294931233306,
+        0.004377320104529616
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6135,
+          "coverage_ci": [
+            0.5917552092842706,
+            0.6349114528744859
+          ],
+          "lower_miss_rate": 0.386,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.843,
+          "overshoot_ci": [
+            0.8263051901001465,
+            0.8586823194087457
+          ],
+          "mean_clipped_width": 0.02236358389819714,
+          "median_clipped_width": 0.013391072443081853
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.635,
+          "coverage_ci": [
+            0.6134650934210641,
+            0.6561383568548824
+          ],
+          "lower_miss_rate": 0.363,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0015,
+          "overshoot_rate": 0.9135,
+          "overshoot_ci": [
+            0.9003157339600907,
+            0.9254565093685941
+          ],
+          "mean_clipped_width": 0.024373652021535696,
+          "median_clipped_width": 0.014609473097485726
+        },
+        "delong_logit": {
+          "coverage": 0.711,
+          "coverage_ci": [
+            0.6905845027488051,
+            0.7307951178287464
+          ],
+          "lower_miss_rate": 0.2635,
+          "upper_miss_rate": 0.0255,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0344576113689189,
+          "median_clipped_width": 0.01923984820800756
+        },
+        "hanley_mcneil": {
+          "coverage": 0.972,
+          "coverage_ci": [
+            0.9637922708941107,
+            0.9787813191809112
+          ],
+          "lower_miss_rate": 0.028,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0015,
+          "collapse_ci": [
+            0.00030944294931233306,
+            0.004377320104529616
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9985,
+          "overshoot_ci": [
+            0.9956226798954704,
+            0.9996905570506877
+          ],
+          "mean_clipped_width": 0.04726592364145125,
+          "median_clipped_width": 0.04029744332931373
+        },
+        "newcombe_m5": {
+          "coverage": 0.979,
+          "coverage_ci": [
+            0.9717191992493818,
+            0.9848241504387935
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.021,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11436846616841316,
+          "median_clipped_width": 0.1095764619876416
+        },
+        "hm_score_asym": {
+          "coverage": 0.9925,
+          "coverage_ci": [
+            0.9876600162642141,
+            0.9957964082431108
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0075,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16377498276672384,
+          "median_clipped_width": 0.15952219957127678
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 2000,
+      "n_pos": 10,
+      "n_neg": 1990,
+      "prevalence": 0.005,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9988807788944724,
+      "auc_eq_1_rate": 0.1915,
+      "auc_eq_1_ci": [
+        0.1744672229822244,
+        0.20944205312048855
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.467,
+          "coverage_ci": [
+            0.44494671432193456,
+            0.4891501681989529
+          ],
+          "lower_miss_rate": 0.533,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.1915,
+          "collapse_ci": [
+            0.1744672229822244,
+            0.20944205312048855
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.8055,
+          "overshoot_ci": [
+            0.787460287415948,
+            0.8226393771951273
+          ],
+          "mean_clipped_width": 0.0030785897153487,
+          "median_clipped_width": 0.000866219061170459
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.479,
+          "coverage_ci": [
+            0.4569006915130257,
+            0.5011609598191868
+          ],
+          "lower_miss_rate": 0.3295,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.1915,
+          "collapse_ci": [
+            0.1744672229822244,
+            0.20944205312048855
+          ],
+          "nan_rate": 0.1915,
+          "overshoot_rate": 0.8075,
+          "overshoot_ci": [
+            0.7895252158847861,
+            0.8245684887677462
+          ],
+          "mean_clipped_width": 0.004130946827189192,
+          "median_clipped_width": 0.0013469404833215126
+        },
+        "delong_logit": {
+          "coverage": 0.705,
+          "coverage_ci": [
+            0.684473215605319,
+            0.724924104799592
+          ],
+          "lower_miss_rate": 0.2525,
+          "upper_miss_rate": 0.0425,
+          "collapse_rate": 0.1915,
+          "collapse_ci": [
+            0.1744672229822244,
+            0.20944205312048855
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0062974126712322534,
+          "median_clipped_width": 0.0018602078765448393
+        },
+        "hanley_mcneil": {
+          "coverage": 0.8085,
+          "coverage_ci": [
+            0.7905579468795114,
+            0.8255327770177756
+          ],
+          "lower_miss_rate": 0.1915,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.1915,
+          "collapse_ci": [
+            0.1744672229822244,
+            0.20944205312048855
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.8085,
+          "overshoot_ci": [
+            0.7905579468795114,
+            0.8255327770177756
+          ],
+          "mean_clipped_width": 0.01138311491868228,
+          "median_clipped_width": 0.007911665512406296
+        },
+        "newcombe_m5": {
+          "coverage": 0.987,
+          "coverage_ci": [
+            0.9810096506617758,
+            0.9914908696084256
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.013,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.10025981676602984,
+          "median_clipped_width": 0.09878233240562129
+        },
+        "hm_score_asym": {
+          "coverage": 0.993,
+          "coverage_ci": [
+            0.9882830542294679,
+            0.9961679060996261
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.007,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.15192691792768057,
+          "median_clipped_width": 0.15071411781665145
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 100,
+      "n_neg": 100,
+      "prevalence": 0.5,
+      "true_auc": 0.8,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.7986976499999999,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.949,
+          "coverage_ci": [
+            0.9384302465684916,
+            0.9582271615092796
+          ],
+          "lower_miss_rate": 0.035,
+          "upper_miss_rate": 0.016,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12128626206086511,
+          "median_clipped_width": 0.12154016818196678
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.951,
+          "coverage_ci": [
+            0.9406073548753107,
+            0.9600432430750411
+          ],
+          "lower_miss_rate": 0.0335,
+          "upper_miss_rate": 0.0155,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12205156596896356,
+          "median_clipped_width": 0.12230022694948628
+        },
+        "delong_logit": {
+          "coverage": 0.958,
+          "coverage_ci": [
+            0.9482629202815104,
+            0.9663633208869061
+          ],
+          "lower_miss_rate": 0.0185,
+          "upper_miss_rate": 0.0235,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12139448432461597,
+          "median_clipped_width": 0.12164268279477652
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9525,
+          "coverage_ci": [
+            0.9422429973496298,
+            0.961402453675573
+          ],
+          "lower_miss_rate": 0.0315,
+          "upper_miss_rate": 0.016,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12275733380600846,
+          "median_clipped_width": 0.12300363134279035
+        },
+        "newcombe_m5": {
+          "coverage": 0.9595,
+          "coverage_ci": [
+            0.9499114510499942,
+            0.9677094434267993
+          ],
+          "lower_miss_rate": 0.014,
+          "upper_miss_rate": 0.0265,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12262403488638936,
+          "median_clipped_width": 0.12286570180001832
+        },
+        "hm_score_asym": {
+          "coverage": 0.9595,
+          "coverage_ci": [
+            0.9499114510499942,
+            0.9677094434267993
+          ],
+          "lower_miss_rate": 0.014,
+          "upper_miss_rate": 0.0265,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.12262403488638936,
+          "median_clipped_width": 0.12286570180001832
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 100,
+      "n_neg": 100,
+      "prevalence": 0.5,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9498585,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.9305,
+          "coverage_ci": [
+            0.9184608304626697,
+            0.9412574977666883
+          ],
+          "lower_miss_rate": 0.0615,
+          "upper_miss_rate": 0.008,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05457875559701318,
+          "median_clipped_width": 0.054630263301905235
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.9315,
+          "coverage_ci": [
+            0.9195335844560832,
+            0.9421815235969991
+          ],
+          "lower_miss_rate": 0.061,
+          "upper_miss_rate": 0.0075,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05494076815500274,
+          "median_clipped_width": 0.054985306288989344
+        },
+        "delong_logit": {
+          "coverage": 0.953,
+          "coverage_ci": [
+            0.942788768038537,
+            0.9618549593358195
+          ],
+          "lower_miss_rate": 0.0235,
+          "upper_miss_rate": 0.0235,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.056791567830208875,
+          "median_clipped_width": 0.056839271654387624
+        },
+        "hanley_mcneil": {
+          "coverage": 0.961,
+          "coverage_ci": [
+            0.951563153236062,
+            0.969052340321924
+          ],
+          "lower_miss_rate": 0.035,
+          "upper_miss_rate": 0.004,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.006,
+          "overshoot_ci": [
+            0.0031040162823773266,
+            0.010457313821794881
+          ],
+          "mean_clipped_width": 0.06220093950621204,
+          "median_clipped_width": 0.06236803964366544
+        },
+        "newcombe_m5": {
+          "coverage": 0.978,
+          "coverage_ci": [
+            0.970577590517262,
+            0.983970352830151
+          ],
+          "lower_miss_rate": 0.0035,
+          "upper_miss_rate": 0.0185,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06525997696681915,
+          "median_clipped_width": 0.06537237717960998
+        },
+        "hm_score_asym": {
+          "coverage": 0.978,
+          "coverage_ci": [
+            0.970577590517262,
+            0.983970352830151
+          ],
+          "lower_miss_rate": 0.0035,
+          "upper_miss_rate": 0.0185,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06525997696681915,
+          "median_clipped_width": 0.06537237717960998
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 100,
+      "n_neg": 100,
+      "prevalence": 0.5,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9900981000000001,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.864,
+          "coverage_ci": [
+            0.8481929674587787,
+            0.8787312363824694
+          ],
+          "lower_miss_rate": 0.135,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.3925,
+          "overshoot_ci": [
+            0.37102021747975267,
+            0.41429548570582597
+          ],
+          "mean_clipped_width": 0.01791914400643407,
+          "median_clipped_width": 0.01728749871393831
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.8665,
+          "coverage_ci": [
+            0.8508061945110202,
+            0.8811104403084034
+          ],
+          "lower_miss_rate": 0.1325,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.4085,
+          "overshoot_ci": [
+            0.3868544802674136,
+            0.43041420779039136
+          ],
+          "mean_clipped_width": 0.018031805244950246,
+          "median_clipped_width": 0.017387390611773412
+        },
+        "delong_logit": {
+          "coverage": 0.9395,
+          "coverage_ci": [
+            0.9281411004979896,
+            0.9495479849066164
+          ],
+          "lower_miss_rate": 0.0385,
+          "upper_miss_rate": 0.022,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.021074674391005986,
+          "median_clipped_width": 0.020257599793117143
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9675,
+          "coverage_ci": [
+            0.9587618263959311,
+            0.9748294916739725
+          ],
+          "lower_miss_rate": 0.0325,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9605,
+          "overshoot_ci": [
+            0.9510122229893169,
+            0.9686050772106086
+          ],
+          "mean_clipped_width": 0.023283866173508107,
+          "median_clipped_width": 0.022586239872672276
+        },
+        "newcombe_m5": {
+          "coverage": 0.988,
+          "coverage_ci": [
+            0.982197268643678,
+            0.9922966566297815
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.012,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.033639390745906994,
+          "median_clipped_width": 0.03327544207444044
+        },
+        "hm_score_asym": {
+          "coverage": 0.988,
+          "coverage_ci": [
+            0.982197268643678,
+            0.9922966566297815
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.012,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.033639390745906994,
+          "median_clipped_width": 0.03327544207444044
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 100,
+      "n_neg": 100,
+      "prevalence": 0.5,
+      "true_auc": 0.999,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9990294,
+      "auc_eq_1_rate": 0.134,
+      "auc_eq_1_ci": [
+        0.11936526255294427,
+        0.14971658818998115
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.675,
+          "coverage_ci": [
+            0.6539776625369245,
+            0.6955080728494214
+          ],
+          "lower_miss_rate": 0.325,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.134,
+          "collapse_ci": [
+            0.11936526255294427,
+            0.14971658818998115
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.865,
+          "overshoot_ci": [
+            0.8492380529866601,
+            0.8796831241900032
+          ],
+          "mean_clipped_width": 0.0025184075112562585,
+          "median_clipped_width": 0.0018985294252763518
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.675,
+          "coverage_ci": [
+            0.6539776625369245,
+            0.6955080728494214
+          ],
+          "lower_miss_rate": 0.191,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.134,
+          "collapse_ci": [
+            0.11936526255294427,
+            0.14971658818998115
+          ],
+          "nan_rate": 0.134,
+          "overshoot_rate": 0.865,
+          "overshoot_ci": [
+            0.8492380529866601,
+            0.8796831241900032
+          ],
+          "mean_clipped_width": 0.002923021413911815,
+          "median_clipped_width": 0.0021754085165023307
+        },
+        "delong_logit": {
+          "coverage": 0.838,
+          "coverage_ci": [
+            0.8211092148483818,
+            0.8538933058767025
+          ],
+          "lower_miss_rate": 0.134,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.134,
+          "collapse_ci": [
+            0.11936526255294427,
+            0.14971658818998115
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.004813972013833588,
+          "median_clipped_width": 0.003989007621763019
+        },
+        "hanley_mcneil": {
+          "coverage": 0.866,
+          "coverage_ci": [
+            0.8502834118100189,
+            0.8806347374470558
+          ],
+          "lower_miss_rate": 0.134,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.134,
+          "collapse_ci": [
+            0.11936526255294427,
+            0.14971658818998115
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.866,
+          "overshoot_ci": [
+            0.8502834118100189,
+            0.8806347374470558
+          ],
+          "mean_clipped_width": 0.004642312937525714,
+          "median_clipped_width": 0.004385648245471274
+        },
+        "newcombe_m5": {
+          "coverage": 0.9955,
+          "coverage_ci": [
+            0.9914748587590049,
+            0.9979403114715096
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0045,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.021342087564754194,
+          "median_clipped_width": 0.020912840125376975
+        },
+        "hm_score_asym": {
+          "coverage": 0.9955,
+          "coverage_ci": [
+            0.9914748587590049,
+            0.9979403114715096
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0045,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.021342087564754194,
+          "median_clipped_width": 0.020912840125376975
+        }
+      }
+    }
+  ],
+  "dgp_sensitivity_cells": [
+    {
+      "dgp": "exponential",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9481108080808082,
+      "auc_eq_1_rate": 0.0285,
+      "auc_eq_1_ci": [
+        0.021655518443871286,
+        0.03676886985847281
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.654,
+          "coverage_ci": [
+            0.6326882536153118,
+            0.674859302687072
+          ],
+          "lower_miss_rate": 0.3455,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0285,
+          "collapse_ci": [
+            0.021655518443871286,
+            0.03676886985847281
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9345,
+          "overshoot_ci": [
+            0.9227559446019328,
+            0.9449494620964668
+          ],
+          "mean_clipped_width": 0.1254789547037886,
+          "median_clipped_width": 0.09496116574717678
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.671,
+          "coverage_ci": [
+            0.6499189870112217,
+            0.6915785277287159
+          ],
+          "lower_miss_rate": 0.3,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0285,
+          "collapse_ci": [
+            0.021655518443871286,
+            0.03676886985847281
+          ],
+          "nan_rate": 0.0285,
+          "overshoot_rate": 0.963,
+          "overshoot_ci": [
+            0.9537706611985064,
+            0.9708375375877352
+          ],
+          "mean_clipped_width": 0.14105357087873927,
+          "median_clipped_width": 0.10845245039019158
+        },
+        "delong_logit": {
+          "coverage": 0.718,
+          "coverage_ci": [
+            0.6977196841287577,
+            0.7376392785145877
+          ],
+          "lower_miss_rate": 0.254,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0285,
+          "collapse_ci": [
+            0.021655518443871286,
+            0.03676886985847281
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.18062953016862007,
+          "median_clipped_width": 0.15528704943909427
+        },
+        "hanley_mcneil": {
+          "coverage": 0.764,
+          "coverage_ci": [
+            0.74476121360102,
+            0.7824617293135743
+          ],
+          "lower_miss_rate": 0.2325,
+          "upper_miss_rate": 0.0035,
+          "collapse_rate": 0.0285,
+          "collapse_ci": [
+            0.021655518443871286,
+            0.03676886985847281
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9245,
+          "overshoot_ci": [
+            0.9120377387059779,
+            0.9356997833835491
+          ],
+          "mean_clipped_width": 0.13206563830299142,
+          "median_clipped_width": 0.11967369398571259
+        },
+        "newcombe_m5": {
+          "coverage": 0.8995,
+          "coverage_ci": [
+            0.8854816847683062,
+            0.912334102602473
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.1005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1613282263590429,
+          "median_clipped_width": 0.15447242743902834
+        },
+        "hm_score_asym": {
+          "coverage": 0.9425,
+          "coverage_ci": [
+            0.9313816645287246,
+            0.9522975226197493
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0575,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20553365684726044,
+          "median_clipped_width": 0.19863053318453827
+        }
+      }
+    },
+    {
+      "dgp": "exponential",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9896222727272728,
+      "auc_eq_1_rate": 0.4715,
+      "auc_eq_1_ci": [
+        0.4494279715895425,
+        0.4936556989931663
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.298,
+          "coverage_ci": [
+            0.27801296482088184,
+            0.31858086715076916
+          ],
+          "lower_miss_rate": 0.702,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.4715,
+          "collapse_ci": [
+            0.4494279715895425,
+            0.4936556989931663
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.528,
+          "overshoot_ci": [
+            0.5058437964798472,
+            0.5500740009110707
+          ],
+          "mean_clipped_width": 0.029082624774517053,
+          "median_clipped_width": 0.00038099067158570143
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.306,
+          "coverage_ci": [
+            0.2858501614748163,
+            0.3267200838976675
+          ],
+          "lower_miss_rate": 0.2225,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.4715,
+          "collapse_ci": [
+            0.4494279715895425,
+            0.4936556989931663
+          ],
+          "nan_rate": 0.4715,
+          "overshoot_rate": 0.5285,
+          "overshoot_ci": [
+            0.5063443010068337,
+            0.5505720284104575
+          ],
+          "mean_clipped_width": 0.060427806613206236,
+          "median_clipped_width": 0.016848415391492844
+        },
+        "delong_logit": {
+          "coverage": 0.307,
+          "coverage_ci": [
+            0.2868303177722586,
+            0.3277369799701052
+          ],
+          "lower_miss_rate": 0.6465,
+          "upper_miss_rate": 0.0465,
+          "collapse_rate": 0.4715,
+          "collapse_ci": [
+            0.4494279715895425,
+            0.4936556989931663
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.052488043797155826,
+          "median_clipped_width": 0.0016065926274391185
+        },
+        "hanley_mcneil": {
+          "coverage": 0.4185,
+          "coverage_ci": [
+            0.39676290472614817,
+            0.4404764057677936
+          ],
+          "lower_miss_rate": 0.5815,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.4715,
+          "collapse_ci": [
+            0.4494279715895425,
+            0.4936556989931663
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.526,
+          "overshoot_ci": [
+            0.5038419982065389,
+            0.5480816710429769
+          ],
+          "mean_clipped_width": 0.03386453441781899,
+          "median_clipped_width": 0.004507596029719396
+        },
+        "newcombe_m5": {
+          "coverage": 0.9,
+          "coverage_ci": [
+            0.8860100257045732,
+            0.9128042164465584
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.1,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11304952696816897,
+          "median_clipped_width": 0.09895282895018853
+        },
+        "hm_score_asym": {
+          "coverage": 0.9245,
+          "coverage_ci": [
+            0.9120377387059779,
+            0.9356997833835491
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0755,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16286747770676083,
+          "median_clipped_width": 0.15062344056274768
+        }
+      }
+    },
+    {
+      "dgp": "exponential",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9496926631578947,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8725,
+          "coverage_ci": [
+            0.8570850883940355,
+            0.8868133471328611
+          ],
+          "lower_miss_rate": 0.1235,
+          "upper_miss_rate": 0.004,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.161,
+          "overshoot_ci": [
+            0.14514844675204502,
+            0.1778520331166998
+          ],
+          "mean_clipped_width": 0.08020731722982187,
+          "median_clipped_width": 0.08196095561128647
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.875,
+          "coverage_ci": [
+            0.859704381192545,
+            0.8891864562741764
+          ],
+          "lower_miss_rate": 0.1215,
+          "upper_miss_rate": 0.0035,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.1865,
+          "overshoot_ci": [
+            0.1696485002619965,
+            0.20427568765478657
+          ],
+          "mean_clipped_width": 0.08208139517381824,
+          "median_clipped_width": 0.08389004324942018
+        },
+        "delong_logit": {
+          "coverage": 0.922,
+          "coverage_ci": [
+            0.9093678531477931,
+            0.9333776085148061
+          ],
+          "lower_miss_rate": 0.0555,
+          "upper_miss_rate": 0.0225,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.08838625220730223,
+          "median_clipped_width": 0.091579601952058
+        },
+        "hanley_mcneil": {
+          "coverage": 0.913,
+          "coverage_ci": [
+            0.8997844071735885,
+            0.9249894024215847
+          ],
+          "lower_miss_rate": 0.079,
+          "upper_miss_rate": 0.008,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.286,
+          "overshoot_ci": [
+            0.2662709577686229,
+            0.30635827394943005
+          ],
+          "mean_clipped_width": 0.081031158343888,
+          "median_clipped_width": 0.08355086685438773
+        },
+        "newcombe_m5": {
+          "coverage": 0.8705,
+          "coverage_ci": [
+            0.8549909787887788,
+            0.8849135286627188
+          ],
+          "lower_miss_rate": 0.049,
+          "upper_miss_rate": 0.0805,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06611822031918194,
+          "median_clipped_width": 0.06654878431749073
+        },
+        "hm_score_asym": {
+          "coverage": 0.9555,
+          "coverage_ci": [
+            0.9455219886425167,
+            0.964113055495469
+          ],
+          "lower_miss_rate": 0.009,
+          "upper_miss_rate": 0.0355,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.08666169590534602,
+          "median_clipped_width": 0.08732592130257044
+        }
+      }
+    },
+    {
+      "dgp": "exponential",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.989876694736842,
+      "auc_eq_1_rate": 0.028,
+      "auc_eq_1_ci": [
+        0.021218680819088783,
+        0.0362077291058893
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6225,
+          "coverage_ci": [
+            0.6008376560082851,
+            0.6438025495844727
+          ],
+          "lower_miss_rate": 0.3775,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.028,
+          "collapse_ci": [
+            0.021218680819088783,
+            0.0362077291058893
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9575,
+          "overshoot_ci": [
+            0.9477140867576258,
+            0.9659139254068492
+          ],
+          "mean_clipped_width": 0.0246730499245254,
+          "median_clipped_width": 0.018035223972200032
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.627,
+          "coverage_ci": [
+            0.6053817893206813,
+            0.6482451857745796
+          ],
+          "lower_miss_rate": 0.345,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.028,
+          "collapse_ci": [
+            0.021218680819088783,
+            0.0362077291058893
+          ],
+          "nan_rate": 0.028,
+          "overshoot_rate": 0.962,
+          "overshoot_ci": [
+            0.9526661356949869,
+            0.9699457245568909
+          ],
+          "mean_clipped_width": 0.025766932981805477,
+          "median_clipped_width": 0.01912757949464855
+        },
+        "delong_logit": {
+          "coverage": 0.6885,
+          "coverage_ci": [
+            0.6676883621870023,
+            0.7087576025773866
+          ],
+          "lower_miss_rate": 0.2775,
+          "upper_miss_rate": 0.034,
+          "collapse_rate": 0.028,
+          "collapse_ci": [
+            0.021218680819088783,
+            0.0362077291058893
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.04057167822446864,
+          "median_clipped_width": 0.03177791506544403
+        },
+        "hanley_mcneil": {
+          "coverage": 0.743,
+          "coverage_ci": [
+            0.7232514641441132,
+            0.7620336388453632
+          ],
+          "lower_miss_rate": 0.2555,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.028,
+          "collapse_ci": [
+            0.021218680819088783,
+            0.0362077291058893
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9555,
+          "overshoot_ci": [
+            0.9455219886425167,
+            0.964113055495469
+          ],
+          "mean_clipped_width": 0.02670464175761207,
+          "median_clipped_width": 0.023439795401244967
+        },
+        "newcombe_m5": {
+          "coverage": 0.8985,
+          "coverage_ci": [
+            0.8844253027040643,
+            0.9113935731693774
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.1015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.03363592013355712,
+          "median_clipped_width": 0.03159970915437149
+        },
+        "hm_score_asym": {
+          "coverage": 0.946,
+          "coverage_ci": [
+            0.9351721452311595,
+            0.9554953768613262
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.054,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05051021120249977,
+          "median_clipped_width": 0.04795788510913557
+        }
+      }
+    },
+    {
+      "dgp": "student_t3",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9503623737373736,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.57,
+          "coverage_ci": [
+            0.5479633278891962,
+            0.5918311402658986
+          ],
+          "lower_miss_rate": 0.43,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.283,
+          "overshoot_ci": [
+            0.2633381012548636,
+            0.3032999844104439
+          ],
+          "mean_clipped_width": 0.09324221120201265,
+          "median_clipped_width": 0.047444523868853894
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.596,
+          "coverage_ci": [
+            0.5741167801826481,
+            0.6176013102103747
+          ],
+          "lower_miss_rate": 0.404,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.365,
+          "overshoot_ci": [
+            0.3438616431451176,
+            0.38653490657893586
+          ],
+          "mean_clipped_width": 0.10183988299171969,
+          "median_clipped_width": 0.05269095766051035
+        },
+        "delong_logit": {
+          "coverage": 0.6485,
+          "coverage_ci": [
+            0.6271199424682137,
+            0.6694437971720836
+          ],
+          "lower_miss_rate": 0.339,
+          "upper_miss_rate": 0.0125,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11311349908500373,
+          "median_clipped_width": 0.051587407438471455
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9935,
+          "coverage_ci": [
+            0.9889104507283436,
+            0.9965346187913324
+          ],
+          "lower_miss_rate": 0.0035,
+          "upper_miss_rate": 0.003,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.98,
+          "overshoot_ci": [
+            0.9728644227313417,
+            0.9856742130859331
+          ],
+          "mean_clipped_width": 0.13692340107317605,
+          "median_clipped_width": 0.1128857651095383
+        },
+        "newcombe_m5": {
+          "coverage": 0.9305,
+          "coverage_ci": [
+            0.9184608304626697,
+            0.9412574977666883
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0695,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16322876038973125,
+          "median_clipped_width": 0.15052112040551924
+        },
+        "hm_score_asym": {
+          "coverage": 0.976,
+          "coverage_ci": [
+            0.9683043044095688,
+            0.9822525154034418
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.024,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.20680615396499258,
+          "median_clipped_width": 0.19505057884885446
+        }
+      }
+    },
+    {
+      "dgp": "student_t3",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9903191414141415,
+      "auc_eq_1_rate": 0.0005,
+      "auc_eq_1_ci": [
+        1.265882386855789e-05,
+        0.0027826398346589465
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.4795,
+          "coverage_ci": [
+            0.4573990485149435,
+            0.501661134891561
+          ],
+          "lower_miss_rate": 0.5205,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.3765,
+          "overshoot_ci": [
+            0.35521002927988926,
+            0.39815270510570194
+          ],
+          "mean_clipped_width": 0.021655249558481655,
+          "median_clipped_width": 0.008842013118684156
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.486,
+          "coverage_ci": [
+            0.4638796853638796,
+            0.5081614152273566
+          ],
+          "lower_miss_rate": 0.5135,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0005,
+          "overshoot_rate": 0.411,
+          "overshoot_ci": [
+            0.3893307263983771,
+            0.4329306168099611
+          ],
+          "mean_clipped_width": 0.023159224912777207,
+          "median_clipped_width": 0.00893118565968365
+        },
+        "delong_logit": {
+          "coverage": 0.681,
+          "coverage_ci": [
+            0.6600688737495979,
+            0.7013991888143563
+          ],
+          "lower_miss_rate": 0.2825,
+          "upper_miss_rate": 0.0365,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.03139706316360489,
+          "median_clipped_width": 0.009906508280628945
+        },
+        "hanley_mcneil": {
+          "coverage": 0.997,
+          "coverage_ci": [
+            0.9934817813900255,
+            0.9988982817749746
+          ],
+          "lower_miss_rate": 0.003,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0005,
+          "collapse_ci": [
+            1.265882386855789e-05,
+            0.0027826398346589465
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9995,
+          "overshoot_ci": [
+            0.997217360165341,
+            0.9999873411761314
+          ],
+          "mean_clipped_width": 0.046120600564855965,
+          "median_clipped_width": 0.036907509201374866
+        },
+        "newcombe_m5": {
+          "coverage": 0.9535,
+          "coverage_ci": [
+            0.9433348239589701,
+            0.9623071755847303
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0465,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11397752666268404,
+          "median_clipped_width": 0.10858769477370511
+        },
+        "hm_score_asym": {
+          "coverage": 0.961,
+          "coverage_ci": [
+            0.951563153236062,
+            0.969052340321924
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.039,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16327253703655814,
+          "median_clipped_width": 0.15846484840050312
+        }
+      }
+    },
+    {
+      "dgp": "student_t3",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9496005578947367,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.823,
+          "coverage_ci": [
+            0.8055532571742944,
+            0.8394941828745223
+          ],
+          "lower_miss_rate": 0.176,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.004,
+          "overshoot_ci": [
+            0.001728449573476145,
+            0.007866303828537383
+          ],
+          "mean_clipped_width": 0.06356443209437664,
+          "median_clipped_width": 0.06571013556089922
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.8255,
+          "coverage_ci": [
+            0.8081427230722167,
+            0.8418972413339727
+          ],
+          "lower_miss_rate": 0.1745,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0055,
+          "overshoot_ci": [
+            0.002748681814632492,
+            0.009819662989899393
+          ],
+          "mean_clipped_width": 0.06494763403195623,
+          "median_clipped_width": 0.06720199604596377
+        },
+        "delong_logit": {
+          "coverage": 0.844,
+          "coverage_ci": [
+            0.8273450581856204,
+            0.859639446540569
+          ],
+          "lower_miss_rate": 0.141,
+          "upper_miss_rate": 0.015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06713143193487357,
+          "median_clipped_width": 0.06946314715902557
+        },
+        "hanley_mcneil": {
+          "coverage": 0.98,
+          "coverage_ci": [
+            0.9728644227313417,
+            0.9856742130859331
+          ],
+          "lower_miss_rate": 0.018,
+          "upper_miss_rate": 0.002,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.2285,
+          "overshoot_ci": [
+            0.21025752801777312,
+            0.24754176055859925
+          ],
+          "mean_clipped_width": 0.08268076019403195,
+          "median_clipped_width": 0.08363458186679218
+        },
+        "newcombe_m5": {
+          "coverage": 0.9485,
+          "coverage_ci": [
+            0.9378866139553728,
+            0.9577724878882076
+          ],
+          "lower_miss_rate": 0.002,
+          "upper_miss_rate": 0.0495,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06674383771074688,
+          "median_clipped_width": 0.06661355526468321
+        },
+        "hm_score_asym": {
+          "coverage": 0.983,
+          "coverage_ci": [
+            0.9763245937726601,
+            0.9881990121026537
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.017,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.08741735609698173,
+          "median_clipped_width": 0.08739821151547572
+        }
+      }
+    },
+    {
+      "dgp": "student_t3",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9900530842105263,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6185,
+          "coverage_ci": [
+            0.5968000591576743,
+            0.6398519056156529
+          ],
+          "lower_miss_rate": 0.3815,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.288,
+          "overshoot_ci": [
+            0.268226789335274,
+            0.3083965406718657
+          ],
+          "mean_clipped_width": 0.019440108195479297,
+          "median_clipped_width": 0.009414637443323048
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.6185,
+          "coverage_ci": [
+            0.5968000591576743,
+            0.6398519056156529
+          ],
+          "lower_miss_rate": 0.3815,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.2945,
+          "overshoot_ci": [
+            0.27458648435654426,
+            0.3150176699882319
+          ],
+          "mean_clipped_width": 0.019657638792946106,
+          "median_clipped_width": 0.009435287519837132
+        },
+        "delong_logit": {
+          "coverage": 0.78,
+          "coverage_ci": [
+            0.7611915913723596,
+            0.7979839014386936
+          ],
+          "lower_miss_rate": 0.204,
+          "upper_miss_rate": 0.016,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.026388814688351886,
+          "median_clipped_width": 0.010205832837865858
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9875,
+          "coverage_ci": [
+            0.981602506586062,
+            0.9918947691611225
+          ],
+          "lower_miss_rate": 0.011,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.987,
+          "overshoot_ci": [
+            0.9810096506617758,
+            0.9914908696084256
+          ],
+          "mean_clipped_width": 0.02798587331989387,
+          "median_clipped_width": 0.022870994588484517
+        },
+        "newcombe_m5": {
+          "coverage": 0.9165,
+          "coverage_ci": [
+            0.9035063000681707,
+            0.9282565255147571
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0835,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.0341512530705427,
+          "median_clipped_width": 0.03125448064655062
+        },
+        "hm_score_asym": {
+          "coverage": 0.972,
+          "coverage_ci": [
+            0.9637922708941107,
+            0.9787813191809112
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05089774410228157,
+          "median_clipped_width": 0.047583502288366164
+        }
+      }
+    }
+  ],
+  "bootstrap_cells": [
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.949744191919192,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.7595,
+          "coverage_ci": [
+            0.7401468691275019,
+            0.7780894042554909
+          ],
+          "lower_miss_rate": 0.235,
+          "upper_miss_rate": 0.0055,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.4705,
+          "overshoot_ci": [
+            0.44843198257808886,
+            0.4926546239631102
+          ],
+          "mean_clipped_width": 0.09642353470618431,
+          "median_clipped_width": 0.0837847274160447
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.785,
+          "coverage_ci": [
+            0.7663340159344693,
+            0.8028266300710689
+          ],
+          "lower_miss_rate": 0.214,
+          "upper_miss_rate": 0.001,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.6815,
+          "overshoot_ci": [
+            0.6605766493800689,
+            0.7018899402362304
+          ],
+          "mean_clipped_width": 0.10620493279165066,
+          "median_clipped_width": 0.09299781329443313
+        },
+        "delong_logit": {
+          "coverage": 0.8295,
+          "coverage_ci": [
+            0.812288473336941,
+            0.8457395213385589
+          ],
+          "lower_miss_rate": 0.1435,
+          "upper_miss_rate": 0.027,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11561690974756143,
+          "median_clipped_width": 0.10044129756228087
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9685,
+          "coverage_ci": [
+            0.9598760283403746,
+            0.9757114337961033
+          ],
+          "lower_miss_rate": 0.0315,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.991,
+          "overshoot_ci": [
+            0.9858132855284855,
+            0.9946575569766045
+          ],
+          "mean_clipped_width": 0.13948226175060166,
+          "median_clipped_width": 0.13302867992063538
+        },
+        "newcombe_m5": {
+          "coverage": 0.9705,
+          "coverage_ci": [
+            0.9621105807008083,
+            0.9774690321342648
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0295,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16503352336898025,
+          "median_clipped_width": 0.16218997328083962
+        },
+        "hm_score_asym": {
+          "coverage": 0.989,
+          "coverage_ci": [
+            0.983392983598715,
+            0.9930938772116712
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.011,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.2085083202453327,
+          "median_clipped_width": 0.20566051059567747
+        },
+        "bootstrap_percentile": {
+          "coverage": 0.7675,
+          "coverage_ci": [
+            0.7483521435033983,
+            0.7858604269652381
+          ],
+          "lower_miss_rate": 0.223,
+          "upper_miss_rate": 0.0095,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.09167865530303027,
+          "median_clipped_width": 0.07936868686868687
+        },
+        "bootstrap_bca": {
+          "coverage": 0.7995,
+          "coverage_ci": [
+            0.7812696964257048,
+            0.8168478361160975
+          ],
+          "lower_miss_rate": 0.177,
+          "upper_miss_rate": 0.0235,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.1072654217725499,
+          "median_clipped_width": 0.0899597844363903
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 10,
+      "n_neg": 990,
+      "prevalence": 0.01,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9905493939393939,
+      "auc_eq_1_rate": 0.009,
+      "auc_eq_1_ci": [
+        0.005342443023395429,
+        0.014186714471514504
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.6165,
+          "coverage_ci": [
+            0.5947818339027539,
+            0.6378760100321503
+          ],
+          "lower_miss_rate": 0.383,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.898,
+          "overshoot_ci": [
+            0.883897260270252,
+            0.9109231589017668
+          ],
+          "mean_clipped_width": 0.022380104462600168,
+          "median_clipped_width": 0.013682035368795087
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.6315,
+          "coverage_ci": [
+            0.609927881017725,
+            0.6526858620061116
+          ],
+          "lower_miss_rate": 0.3595,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.009,
+          "overshoot_rate": 0.9455,
+          "overshoot_ci": [
+            0.9346299677387182,
+            0.955039229200515
+          ],
+          "mean_clipped_width": 0.02446441120498753,
+          "median_clipped_width": 0.01486559397354248
+        },
+        "delong_logit": {
+          "coverage": 0.729,
+          "coverage_ci": [
+            0.7089440444741828,
+            0.7483824365320277
+          ],
+          "lower_miss_rate": 0.2515,
+          "upper_miss_rate": 0.0195,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.035234951911255766,
+          "median_clipped_width": 0.020184875517858303
+        },
+        "hanley_mcneil": {
+          "coverage": 0.966,
+          "coverage_ci": [
+            0.9570941151169238,
+            0.9735029103434364
+          ],
+          "lower_miss_rate": 0.034,
+          "upper_miss_rate": 0.0,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.991,
+          "overshoot_ci": [
+            0.9858132855284855,
+            0.9946575569766045
+          ],
+          "mean_clipped_width": 0.04670699300142502,
+          "median_clipped_width": 0.04042348248373551
+        },
+        "newcombe_m5": {
+          "coverage": 0.9855,
+          "coverage_ci": [
+            0.979241520698723,
+            0.9902681877092329
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.0145,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.11472675860938597,
+          "median_clipped_width": 0.1101927542046881
+        },
+        "hm_score_asym": {
+          "coverage": 0.993,
+          "coverage_ci": [
+            0.9882830542294679,
+            0.9961679060996261
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.007,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.16382778896780137,
+          "median_clipped_width": 0.15979788684866103
+        },
+        "bootstrap_percentile": {
+          "coverage": 0.6375,
+          "coverage_ci": [
+            0.6159924084320522,
+            0.6586036892496429
+          ],
+          "lower_miss_rate": 0.36,
+          "upper_miss_rate": 0.0025,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.022940212121212097,
+          "median_clipped_width": 0.014042929292929274
+        },
+        "bootstrap_bca": {
+          "coverage": 0.703,
+          "coverage_ci": [
+            0.6824370457276809,
+            0.7229661732581094
+          ],
+          "lower_miss_rate": 0.29,
+          "upper_miss_rate": 0.007,
+          "collapse_rate": 0.009,
+          "collapse_ci": [
+            0.005342443023395429,
+            0.014186714471514504
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.02905859319397463,
+          "median_clipped_width": 0.017364159117510325
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 1000,
+      "n_pos": 50,
+      "n_neg": 950,
+      "prevalence": 0.05,
+      "true_auc": 0.99,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9897471368421052,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.8395,
+          "coverage_ci": [
+            0.8226674252343812,
+            0.8553305942962758
+          ],
+          "lower_miss_rate": 0.159,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.1835,
+          "overshoot_ci": [
+            0.1667594817574894,
+            0.20117365994101946
+          ],
+          "mean_clipped_width": 0.017238197281921087,
+          "median_clipped_width": 0.014762157126525122
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.8435,
+          "coverage_ci": [
+            0.8268250957026795,
+            0.8591609115237413
+          ],
+          "lower_miss_rate": 0.155,
+          "upper_miss_rate": 0.0015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.2085,
+          "overshoot_ci": [
+            0.19088374187211504,
+            0.22697492773381578
+          ],
+          "mean_clipped_width": 0.017554877085378763,
+          "median_clipped_width": 0.01505112124586594
+        },
+        "delong_logit": {
+          "coverage": 0.8985,
+          "coverage_ci": [
+            0.8844253027040643,
+            0.9113935731693774
+          ],
+          "lower_miss_rate": 0.079,
+          "upper_miss_rate": 0.0225,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.01995990417916573,
+          "median_clipped_width": 0.016481845836686326
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9975,
+          "coverage_ci": [
+            0.9941755546654815,
+            0.9991877740248061
+          ],
+          "lower_miss_rate": 0.002,
+          "upper_miss_rate": 0.0005,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.9995,
+          "overshoot_ci": [
+            0.997217360165341,
+            0.9999873411761314
+          ],
+          "mean_clipped_width": 0.029361602918585094,
+          "median_clipped_width": 0.028098548684074243
+        },
+        "newcombe_m5": {
+          "coverage": 0.985,
+          "coverage_ci": [
+            0.9786553324889212,
+            0.9898572817087236
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.015,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.035074207489068004,
+          "median_clipped_width": 0.03441416899221006
+        },
+        "hm_score_asym": {
+          "coverage": 0.996,
+          "coverage_ci": [
+            0.9921336961714626,
+            0.9982715504265238
+          ],
+          "lower_miss_rate": 0.0,
+          "upper_miss_rate": 0.004,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05184506875561431,
+          "median_clipped_width": 0.05103982260083584
+        },
+        "bootstrap_percentile": {
+          "coverage": 0.852,
+          "coverage_ci": [
+            0.8356723805649173,
+            0.8672880530663316
+          ],
+          "lower_miss_rate": 0.14,
+          "upper_miss_rate": 0.008,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.016752012631578946,
+          "median_clipped_width": 0.01435184210526319
+        },
+        "bootstrap_bca": {
+          "coverage": 0.8805,
+          "coverage_ci": [
+            0.8654735263081651,
+            0.894400561362976
+          ],
+          "lower_miss_rate": 0.0925,
+          "upper_miss_rate": 0.027,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.019793133035190758,
+          "median_clipped_width": 0.016083883156494616
+        }
+      }
+    },
+    {
+      "dgp": "binormal",
+      "n": 200,
+      "n_pos": 100,
+      "n_neg": 100,
+      "prevalence": 0.5,
+      "true_auc": 0.95,
+      "alpha": 0.05,
+      "n_reps": 2000,
+      "mean_auc_hat": 0.9501760999999999,
+      "auc_eq_1_rate": 0.0,
+      "auc_eq_1_ci": [
+        0.0,
+        0.0018427397934059364
+      ],
+      "methods": {
+        "delong_wald": {
+          "coverage": 0.9305,
+          "coverage_ci": [
+            0.9184608304626697,
+            0.9412574977666883
+          ],
+          "lower_miss_rate": 0.0625,
+          "upper_miss_rate": 0.007,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05425343221662466,
+          "median_clipped_width": 0.05411822722657378
+        },
+        "brunner_munzel_t": {
+          "coverage": 0.9315,
+          "coverage_ci": [
+            0.9195335844560832,
+            0.9421815235969991
+          ],
+          "lower_miss_rate": 0.062,
+          "upper_miss_rate": 0.0065,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.054614316736875085,
+          "median_clipped_width": 0.05445282663003426
+        },
+        "delong_logit": {
+          "coverage": 0.9495,
+          "coverage_ci": [
+            0.9389741333719944,
+            0.9586815775186653
+          ],
+          "lower_miss_rate": 0.0235,
+          "upper_miss_rate": 0.027,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05645959628233904,
+          "median_clipped_width": 0.056276749043110086
+        },
+        "hanley_mcneil": {
+          "coverage": 0.9605,
+          "coverage_ci": [
+            0.9510122229893169,
+            0.9686050772106086
+          ],
+          "lower_miss_rate": 0.0355,
+          "upper_miss_rate": 0.004,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.005,
+          "overshoot_ci": [
+            0.0024002197556657725,
+            0.009175895070019778
+          ],
+          "mean_clipped_width": 0.061992775827977784,
+          "median_clipped_width": 0.06198562098526983
+        },
+        "newcombe_m5": {
+          "coverage": 0.9725,
+          "coverage_ci": [
+            0.9643540087684583,
+            0.9792175448205013
+          ],
+          "lower_miss_rate": 0.005,
+          "upper_miss_rate": 0.0225,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06506385182455085,
+          "median_clipped_width": 0.06501197830677319
+        },
+        "hm_score_asym": {
+          "coverage": 0.9725,
+          "coverage_ci": [
+            0.9643540087684583,
+            0.9792175448205013
+          ],
+          "lower_miss_rate": 0.005,
+          "upper_miss_rate": 0.0225,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.06506385182455085,
+          "median_clipped_width": 0.06501197830677319
+        },
+        "bootstrap_percentile": {
+          "coverage": 0.93,
+          "coverage_ci": [
+            0.9179247019232477,
+            0.9407952339772918
+          ],
+          "lower_miss_rate": 0.0535,
+          "upper_miss_rate": 0.0165,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.05335789374999999,
+          "median_clipped_width": 0.05319999999999997
+        },
+        "bootstrap_bca": {
+          "coverage": 0.943,
+          "coverage_ci": [
+            0.9319224956206372,
+            0.952755033198733
+          ],
+          "lower_miss_rate": 0.029,
+          "upper_miss_rate": 0.028,
+          "collapse_rate": 0.0,
+          "collapse_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "nan_rate": 0.0,
+          "overshoot_rate": 0.0,
+          "overshoot_ci": [
+            0.0,
+            0.0018427397934059364
+          ],
+          "mean_clipped_width": 0.055778292360265894,
+          "median_clipped_width": 0.055538627745227
+        }
+      }
+    }
+  ]
+}
