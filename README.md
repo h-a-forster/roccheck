@@ -1,5 +1,28 @@
 # roccheck
 
+**In plain English:** ROC-AUC and Precision-Recall AUC are the default scorecards for binary classifiers—from medical screening and fraud detection to credit risk—and DeLong confidence intervals are how teams decide whether one model truly beats another. While standard Python libraries compute the headline AUC scores cleanly, subtle traps hide in tied scores, rare-positive datasets (like 1% or 0.1% fraud), and confidence-interval formulas: a careless PR-AUC implementation can make a *worse* model look *better*, and standard uncertainty intervals can miss the true score far more often than advertised.
+
+`roccheck` builds exact arbitrary-precision rational (`fractions.Fraction`) oracles for ROC-AUC, PR-AUC, and DeLong variance, then audits `scikit-learn`, `scipy`, and `statsmodels` across normal, tied, and rare-positive regimes:
+- **Point scores are exact, but boundary APIs have real traps:** `roc_auc_score`, `average_precision_score`, `mannwhitneyu`, and `rank_compare_2indep` match exact rational oracles to `<= 1.11e-16`. However, `statsmodels` returns `[nan, nan]` when variance is zero and overshoots `[0, 1]` near separation, while `scipy.stats.mannwhitneyu(..., method="exact")` silently ignores ties (returning `0.171429` instead of exact `0.242857` on a 4-vs-4 tied sample).
+- **Trapezoidal PR-AUC can reward model degradation:** Under tied or coarse scores, `auc(recall, precision)` silently inflates scores (up to `+0.4627` / `25.9×` on top-5% capped scores at `p = 0.001`)—coarsening a calibrated model down to 2 bins destroys ROC-AUC (`0.9513 -> 0.6048`) yet *increases* trapezoidal PR-AUC (`0.4195 -> 0.4652`).
+- **Confidence intervals break down on rare positives:** In rare-positive high-AUC regimes (`5/1000, AUC = 0.999`), nominal 95% DeLong Wald coverage collapses to **37.1%** (with 50.8% variance collapse), whereas asymmetric Hanley-McNeil score inversion never collapses or overshoots `[0, 1]` and holds **95.6%** coverage where symmetric Newcombe Method 5 drops to **87.1%**.
+
+<details>
+<summary>Key terms (plain English)</summary>
+
+- **ROC-AUC:** The probability that a classifier ranks a randomly chosen positive example higher than a randomly chosen negative example (0.5 is random guessing; 1.0 is perfect separation).
+- **PR-AUC & Average Precision:** Area under the Precision-Recall curve, preferred when positives are rare; step-function Average Precision (`average_precision_score`) handles tied scores cleanly, whereas trapezoidal `auc(recall, precision)` linearly interpolates across ties and can inflate scores.
+- **DeLong variance & confidence interval:** A widely used nonparametric method for estimating the uncertainty of a single ROC-AUC or testing the difference between two classifiers' AUCs on the same dataset.
+- **Rare-positive / class-imbalanced regime:** Settings where positive cases make up only a tiny fraction of the data (e.g., 0.1%–1%), causing normal-approximation intervals to under-cover or collapse.
+- **Score inversion interval (Newcombe / Hanley-McNeil):** A confidence-interval construction that solves for the range of true AUC values consistent with the observed score, guaranteeing bounds stay strictly inside `[0, 1]` without collapsing at `AUC = 1`.
+- **Exact rational oracle (`fractions.Fraction`):** Computing metrics with exact integer fractions instead of floating-point decimals so there is zero rounding error in the ground-truth reference.
+
+</details>
+
+---
+
+## Technical Overview
+
 Exact rational (`fractions.Fraction`) reference oracles and finite-sample numerical audits for
 ROC-AUC, PR-AUC, and DeLong confidence intervals across `scikit-learn`, `scipy`, and `statsmodels`.
 
